@@ -1,4 +1,5 @@
 ![image](https://user-images.githubusercontent.com/113065998/213809070-e495eec9-3c13-4195-b954-827fad7c38b7.png)
+
 So it is officially the first week of class. 
 I am starting this Journal to keep the information that I learn through my networking class. 
 This week we started talking about the OSI model which is how data is sent from point A to point B in terms of computers. There is many useful mnemonics when it comes to remembering these layers within the OSI model. My personal favorite is Please Do Not Throw Sausage Pizza Away.
