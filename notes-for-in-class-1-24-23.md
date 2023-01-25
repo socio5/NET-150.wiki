@@ -25,16 +25,8 @@ Mac address is 6 bytes 48 bits. These are used on layer 2 and hardwired to devic
 first 3 places are for the vendor and last 3 are for serial number for the device. 
 We talked about ipv4 addresses as well and what parts do what. 
 
-FOR LAB 2-1:
-Basically in this lab I was able to make a small network and test it on a virtual sandbox thanks to cisco. I genuinely enjoyed it because I did not know this existed and I find it very satisfying.
-Packet Tracer by Cisco is what I used I did not learn much about the commands, but I got used to the interface.
-The questions that are to be answered specifically are the ones that follow:
-
-How do you deploy workstations and switches in Packet Tracer?
-There is a pretty simple tool box on the bottom left where you can scroll through a variety of Switches and End devices as they call them.
-
-How do connect these devices with cables?
-It's a point and click type of thing. The cables follow the mouse and you must specify which port is to be used.
-
-How do you access the command-line terminal on a Packet Tracer PC?
-You click on the computer then you open a tab which says desktop. From here there is various options or I mean icons. One of those is a command prompt that acts like the real thing. Quite amazing in my opinion.
+I have started reading chapter 1.5 
+The first thing that comes up is wired vs wireless networks here is a chart to help
+![image](https://user-images.githubusercontent.com/113065998/214388695-b0880a2a-5656-4465-b9ae-b51bafe77154.png)
+![image](https://user-images.githubusercontent.com/113065998/214388862-90594ef5-f4f1-461f-a8d3-668e7410c898.png)
+Other than that building a network takes a lot of discipline. You must think about external and internal threats.
