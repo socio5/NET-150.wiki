@@ -15,6 +15,8 @@ Flooding can be a security issue.
 ARP for finding other systems MAC 
 ARP - Address Resolution Protocol 
 
+Running through a lab: login to kali > run a Wireshark capture > and ping a computer > stop with ctrl c > 
+
 NIC only deals with MAC addresses.
 use IP to find MAC address 
 you could build up an ARP table by pinging new addresses
