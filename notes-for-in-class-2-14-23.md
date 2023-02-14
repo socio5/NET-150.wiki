@@ -2,7 +2,7 @@ Today we will do Quiz review and Lab 5-1 review + tech journal review
 
 So what is on the quiz: 
 there is essay question ->
-it is open classroom material including tech journal.
+it is open classroom material including tech journal and Lab and anything on canvas.
 
 We will focus on the bottom 4 layers of OSI model: 
 4 types of topology and know star is the most used. 
@@ -20,4 +20,6 @@ please briefly describe what ARP does on the LAN. Be very Specific in your writi
 determine whether it is on a local ip address or outside. must you broadcast to the getaway if distant or to the LAN. 
 Check your arp cache before you do a broadcast
 send a broadcast to everybody one system out there will have a ip address. 
+
+LAB: 
 
