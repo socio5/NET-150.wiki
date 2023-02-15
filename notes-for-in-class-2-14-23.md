@@ -17,6 +17,11 @@ switch is layer 2
 THE QUESTION
 please briefly describe what ARP does on the LAN. Be very Specific in your writing to show that you fully understand what ARP is and how it works 
 
+notes on that are essentially: protocol or procedure, 
+connects changing ip addresses to fixed physical machine address
+
+An IP address is 32 bits long MAC addresses are 48 bits long also MAC address is in the data link layer
+
 determine whether it is on a local ip address or outside. must you broadcast to the getaway if distant or to the LAN. 
 Check your arp cache before you do a broadcast
 send a broadcast to everybody one system out there will have a ip address. 
