@@ -11,3 +11,8 @@ learn /23 and how to get subnet mask from that.
 private and reserved ranges. 
 - anything starting with 10 
 - 192.168 is a private network 
+
+
+Class A, with over 16 million identifiers
+Class B, with 65,535 identifiers
+Class C, with 254 host identifiers
