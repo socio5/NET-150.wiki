@@ -1,0 +1,27 @@
+question on 4 network topologies. 
+question on Mac addressing hardware address level
+question ipconfig 
+question about osi model layers
+question on how layer 3 works
+question about how arp works talk about cache 
+
+run command to get mac address 
+match osi layers to drop downs.
+routers run on which layer which address ( Network address)
+switch are layer which and which configuration tables of a certain address and a port use
+broadcast address for layer 2 either FFFFFF
+topolgies look at what is there (pay attention to switch) 
+153.104.21.10/23 (host) what will be the netowkr address 
+q12 picking right cider notations
+q13 which layer deals with physical network interface
+q14 find destination mac address
+q15 find true mac address
+q16 any part that is wrong makes all wrong 
+q17 mac address which layer how many bits and how many bytes and it identifies the Block ID OUI organization unique identifier
+q19 default, broadcast(highest), network addresses how to get (ssume arp cache is empty
+q20 note subnet mask 
+q21 ping defualt gateway
+q22 ping request and ping reply make sure ur looking at right packets
+q23 create a lan 
+
+NO essays. or short anwser questions.
