@@ -8,7 +8,8 @@ We will focus on the bottom 4 layers of OSI model:
 4 types of topology and know star is the most used. 
 validating a valid mac address: we use Hex there is 12 characters, 48 bits so 00:1f:25:1c:ab:42 
 letters can be uppercase or lower case the key is 12 hexadecimal semicolons or periods doesn't matter where
-![image](https://user-images.githubusercontent.com/113065998/219658840-86371de6-2007-4eb2-bf67-05e95e5f31d5.png)
+<img width="694" alt="osi-model-table" src="https://user-images.githubusercontent.com/113065998/223424613-f947dbd0-d082-4f4d-9f20-bf848cfa8ba1.png">
+
 
 Data link uses MAC network interface controllers NIC. 
 physical uses IPv4 or network address.
