@@ -31,4 +31,6 @@ arp example: Computer 1 has a packet to send to Computer 2. Through DNS, it dete
 To send the message, it also requires Computer 2's [MAC address]. First, Computer 1 uses a cached ARP table to look up 192.168.0.55 for any existing records of Computer 2's MAC address (00:EB:24:B2:05:AC). If the MAC address is found, it sends an Ethernet [frame] containing the IP packet onto the link with the destination address 00:EB:24:B2:05:AC. If the cache did not produce a result for 192.168.0.55, Computer 1 has to send a broadcast ARP request message (destination FF:FF:FF:FF:FF:FF MAC address), which is accepted by all computers on the local network, requesting an answer for 192.168.0.55.
 
 Computer 2 responds with an ARP response message containing its MAC and IP addresses. As part of fielding the request, Computer 2 may insert an entry for Computer 1 into its ARP table for future use.
+Arp serves: Translates between IP and MAC addresses 
+arp broadcasts: to all machines in broadcast domain
 
