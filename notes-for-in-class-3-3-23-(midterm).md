@@ -25,3 +25,5 @@ q22 ping request and ping reply make sure ur looking at right packets
 q23 create a LAN
 
 NO essays. or short answer questions.
+
+Arp serves: Translates between IP and MAC addresses
