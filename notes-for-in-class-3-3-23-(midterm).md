@@ -18,10 +18,10 @@ q14 find destination mac address
 q15 find true mac address
 q16 any part that is wrong makes all wrong 
 q17 mac address which layer how many bits and how many bytes and it identifies the Block ID OUI organization unique identifier
-q19 default, broadcast(highest), network addresses how to get (ssume arp cache is empty
+q19 default, broadcast(highest), network addresses how to get (assume arp cache is empty
 q20 note subnet mask 
-q21 ping defualt gateway
+q21 ping default gateway
 q22 ping request and ping reply make sure ur looking at right packets
-q23 create a lan 
+q23 create a LAN
 
-NO essays. or short anwser questions.
+NO essays. or short answer questions.
